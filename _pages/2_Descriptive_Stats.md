@@ -17,11 +17,11 @@ In the below, where you are asked to calculate 'by hand', you can use a calculat
 
 (b) Select one whole column from the data, and use **Insert > Scatter Plot** to create a chart of the data. Use **Switch Row/Column** to make it into a one-dimensional plot showing the values on a single line. (Remember that multiple points with the same value will show as a single point.)
 
-(c) Where do you think the mean of this dataset will be? First estimate by looking at the plot (and type your estimate into a cell in the spreadsheet), then calculate it by hand, and then use the `=AVERAGE()` function to check your answer.
+(c) Where do you think the mean of this dataset will be? First estimate by looking at the plot (and type your estimate into a cell in the spreadsheet), then calculate it using the `=AVERAGE()` function.
 
 (d) Repeat this for each of the other columns in the data: creating separate charts for each, and estimating then calculating the mean. (You could also create one chart using all the columns, and then **Switch Row/Column** will show each as a separate line.)
 
-(e) Which of the datasets do you think has the largest and smallest standard deviation? Make an estimate by looking at the charts, then calculate them (first by hand, then check using the `=STDEV.S()`(Excel) / `=STDEV()` (Sheets) function.)
+(e) Which of the datasets do you think has the largest and smallest standard deviation? Make an estimate by looking at the charts, then calculate them (using the `=STDEV.S()`(Excel) / `=STDEV()` (Sheets) function.)
 
 ```
 
@@ -45,8 +45,7 @@ In the below, where you are asked to calculate 'by hand', you can use a calculat
 
 (f) Calculate an estimate for the mean, median, mode, variance and standard deviation for each of the datasets, and compare these to your predictions.
 
-(g) Explain why, given this data, you can only estimate the mean and not calculate it
-precisely. (Type your answer into a cell in the spreadsheet, so you have a record of it.)
+(g) Explain why, given this data, you can only estimate the mean and not calculate it precisely. (Type your answer into a cell in the spreadsheet, so you have a record of it.)
 
 (h) How might you calculate the largest and smallest possible values the mean could take for each dataset?
 
